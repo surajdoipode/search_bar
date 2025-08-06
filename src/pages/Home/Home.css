@@ -1,0 +1,19 @@
+.App{
+padding-bottom:500px;
+width: 100%;
+}
+.searchingbar{
+    width: 100%;
+    margin: auto;
+    display: block;
+    background:red;
+    text-align: center;
+}
+.btn{
+    background: none;
+    border: green solid black;
+}
+.btn:hover{
+background: white;
+color:black;
+}

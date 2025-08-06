@@ -1,0 +1,14 @@
+.data{
+padding-left:5%;
+/* background:white; */
+border: 16px;
+color: black;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: x-large;
+padding-top:5px;
+
+/* background: white; */
+/* height:20p; */
+}
